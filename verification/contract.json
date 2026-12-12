@@ -1,0 +1,8 @@
+{
+  "scope": "拥有上下文文本的错误链，最多 16 层，从外向内查询。",
+  "domain": "包装深度 0..19，检查新增结果及根因不变。",
+  "mutant": [
+    "    if e.depth == 16 || op.len == 0 || op.len > 127 { return false; }",
+    "    if e.depth >= 15 || op.len == 0 || op.len > 127 { return false; }"
+  ]
+}
