@@ -3,9 +3,16 @@
 建议导入名为 `error_context`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-wrap(cause, operation)
-cause()
-code()
+new_error(code, cause)
+wrap(e, operation)
+pop(e)
+clear_context(e)
+depth(e)
+has_context(e)
+operation(e, index)
+root_operation(e)
+cause(e)
+code(e)
 ```
 
 | 契约 | 含义 |

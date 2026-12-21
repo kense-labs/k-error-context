@@ -2,6 +2,12 @@
 
 All notable changes to `k-error-context` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Completed the `error_context` API with `new_error`, `pop`, `clear_context`, `depth`, `has_context`, and `root_operation`.
+- Expanded E2E tests and verification model coverage for all context chain operations.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification
